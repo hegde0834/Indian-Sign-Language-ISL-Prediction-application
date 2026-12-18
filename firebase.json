@@ -1,0 +1,52 @@
+{
+  "hosting": {
+    "public": ".",
+    "cleanUrls": true,
+    "ignore": [
+      "firebase.json",
+      ".firebaserc",
+      ".gitignore",
+      ".dockerignore",
+      "Dockerfile",
+      "requirements.txt",
+      "README.md",
+      "**/.*",
+      "**/__pycache__/**",
+      "**/*.py",
+      "models/**",
+      "data/dataset.csv",
+      "cache/**",
+      "scratch/**",
+      "scripts/**",
+      "Data sets/**"
+    ],
+    "rewrites": [
+      {
+        "source": "/api/**",
+        "run": {
+          "serviceId": "isl-web-app",
+          "region": "us-central1"
+        }
+      },
+      {
+        "source": "/video_feed",
+        "run": {
+          "serviceId": "isl-web-app",
+          "region": "us-central1"
+        }
+      },
+      {
+        "source": "/phrases",
+        "destination": "/lessons.html"
+      },
+      {
+        "source": "/learn",
+        "destination": "/lessons.html"
+      },
+      {
+        "source": "/about",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

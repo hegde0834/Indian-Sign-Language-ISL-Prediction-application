@@ -1,0 +1,16 @@
+.git
+.github
+.gitignore
+__pycache__
+*.pyc
+cache
+scratch
+Data sets
+data/dataset.csv
+.idea
+.firebase
+test_*.py
+app.py
+collect_data.py
+train.py
+README.md
