@@ -1,5 +1,6 @@
 {
   "hosting": {
+    "site": "isl-sign-app-0834",
     "public": ".",
     "cleanUrls": true,
     "ignore": [
