@@ -22,20 +22,6 @@
     ],
     "rewrites": [
       {
-        "source": "/api/**",
-        "run": {
-          "serviceId": "isl-web-app",
-          "region": "us-central1"
-        }
-      },
-      {
-        "source": "/video_feed",
-        "run": {
-          "serviceId": "isl-web-app",
-          "region": "us-central1"
-        }
-      },
-      {
         "source": "/phrases",
         "destination": "/lessons.html"
       },
